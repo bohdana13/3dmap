@@ -1,2 +1,5 @@
 github-actions-key
 github-actions-key.pub
+.env
+certbot/conf/
+certbot/www/
